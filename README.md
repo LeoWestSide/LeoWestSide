@@ -45,18 +45,18 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [VisualizerAlgorithms](https://github.com/dongo2507/VisualizerAlgorithms) | Visualizer Algorithms Tool  | Python + Tkinter |
-| [DIP](https://github.com/dongo2507/DIP) | Seatbelt Detection Tool  | Python + Tkinter |
-| [Fishing Tackle Shop](https://github.com/dongo2507/Fishing_Tackle_Shop_Website) | E-commerce mini shop | Java, Java Servlet + Hibernate, PostgreSQL |
-| [TRFC Fraud & AML Agent](https://github.com/dongo2507/trfc-fraud-aml-agent) | Agent that monitors transactions to detect fraud and AML (anti-money laundering) risks | Python |
-| [Dormitory Management System](https://github.com/dongo2507/Dormitory_Management_System) | Management system for dormitory operations| C# |
-| [2048 Web Game](https://github.com/dongo2507/2048-Web-Game) | Browser version of the 2048 puzzle game | HTML, CSS, JavaScript |
+| [VisualizerAlgorithms](https://github.com/LeoWestSide/VisualizerAlgorithms) | Visualizer Algorithms Tool  | Python + Tkinter |
+| [DIP](https://github.com/LeoWestSide/DIP) | Seatbelt Detection Tool  | Python + Tkinter |
+| [Fishing Tackle Shop](https://github.com/LeoWestSide/Fishing_Tackle_Shop_Website) | E-commerce mini shop | Java, Java Servlet + Hibernate, PostgreSQL |
+| [TRFC Fraud & AML Agent](https://github.com/LeoWestSide/trfc-fraud-aml-agent) | Agent that monitors transactions to detect fraud and AML (anti-money laundering) risks | Python |
+| [PyClass](https://github.com/LeoWestSide/PyClass) |  Python Learning Management Web Application  |  Python, Flask, PostgreSQL, HTML, CSS |
+| [Dormitory Management System](https://github.com/LeoWestSide/Dormitory_Management_System) | Management system for dormitory operations| C# |
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dongo2507&show_icons=true&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dongo2507&layout=compact&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LeoWestSide&show_icons=true&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeoWestSide&layout=compact&hide_border=true" height="150" />
 </p>
 
 ## 📫 Contact
