@@ -46,7 +46,6 @@
 | Project | Description | Tech |
 |---|---|---|
 | [Investment-Portfolio-Tracking-and-Price-Alert-Application](https://github.com/bieuhuongtran/Investment-Portfolio-Tracking-and-Price-Alert-Application) |An Domain Application In Cloud Computing| Python + Boto3 + Pydantic + AWS Services |
-| [VisualizerAlgorithms](https://github.com/LeoWestSide/VisualizerAlgorithms) | Visualizer Algorithms Tool  | Python + Tkinter |
 | [DIP](https://github.com/LeoWestSide/DIP) | Seatbelt Detection Tool  | Python + Tkinter |
 | [Fishing Tackle Shop](https://github.com/LeoWestSide/Fishing_Tackle_Shop_Website) | E-commerce mini shop | Java, Java Servlet + Hibernate, PostgreSQL |
 | [TRFC Fraud & AML Agent](https://github.com/LeoWestSide/trfc-fraud-aml-agent) | Agent that monitors transactions to detect fraud and AML (anti-money laundering) risks | Python |
