@@ -51,8 +51,6 @@
 | [Fishing Tackle Shop](https://github.com/LeoWestSide/Fishing_Tackle_Shop_Website) | E-commerce mini shop | Java, Java Servlet + Hibernate, PostgreSQL |
 | [TRFC Fraud & AML Agent](https://github.com/LeoWestSide/trfc-fraud-aml-agent) | Agent that monitors transactions to detect fraud and AML (anti-money laundering) risks | Python |
 | [PyClass](https://github.com/LeoWestSide/PyClass) |  Python Learning Management Web Application  |  Python, Flask, PostgreSQL, HTML, CSS |
-| [Dormitory Management System](https://github.com/LeoWestSide/Dormitory_Management_System) | Management system for dormitory operations| C# |
-
 ## 📊 GitHub stats
 
 <p align="center">
